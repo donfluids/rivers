@@ -196,6 +196,11 @@
   .feature-intro .card-top img { width: 72px; height: 72px; border-radius: 18px; }
   .play-badge { display: inline-flex; margin: -13px -12px; border-radius: 12px; }
   .play-badge img { height: 74px; width: auto; display: block; }
+  .stores { display: inline-flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .stores > a { flex: none; }
+  .store-badge { display: inline-flex; border-radius: 9px; }
+  .store-badge img { height: 50px; width: auto; display: block; }
+  .store-badge:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
   .play-badge:focus-visible { outline: 2px solid var(--teal); outline-offset: -8px; }
   .actions { align-items: center; }
   .feature-intro .actions { display: flex; gap: 12px; flex-wrap: wrap; }
@@ -305,14 +310,20 @@
     .hills path:nth-child(1) { translate: 0 calc(var(--sy, 0) * 0.07px); }
     .hills path:nth-child(2) { translate: 0 calc(var(--sy, 0) * 0.035px); }
     .hero-band::before { translate: 0 calc(var(--sy, 0) * 0.18px); }
-    .btn, .play-badge { transition: transform .2s ease; }
-    .btn:hover, .play-badge:hover { transform: translateY(-2px); }
+    .btn, .play-badge, .store-badge { transition: transform .2s ease; }
+    .btn:hover, .play-badge:hover, .store-badge:hover { transform: translateY(-2px); }
     html.js .reveal.in { opacity: 1; transform: none; }
     html.js .soon-grid .reveal:nth-child(2), html.js .tenets .reveal:nth-child(2) { transition-delay: .1s; }
     html.js .soon-grid .reveal:nth-child(3), html.js .tenets .reveal:nth-child(3) { transition-delay: .2s; }
     .card, .feature, .tour img { transition: transform .25s ease, box-shadow .25s ease; }
     .soon-grid .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
     .tour li:hover img { transform: translateY(-6px); }
+  }
+  @media (max-width: 400px) {
+    .stores { gap: 10px; }
+    .store-badge img { height: 43px; }
+    .play-badge { margin: -11px -10px; }
+    .play-badge img { height: 64px; }
   }
 </style>
 </head>
@@ -343,7 +354,7 @@
       <h1>Read and study the Bible in Malayalam and English.</h1>
       <p class="lede" style="margin-top:20px">Our Malayalam–English study Bible, <span lang="ml">വേദപുസ്തകം</span>, shows the Hebrew and Greek under every word and works offline. English, Tamil and four-language editions are coming soon.</p>
       <div class="actions">
-        <a class="play-badge" href="https://play.google.com/store/apps/details?id=org.riversresearch.bible.malayalam" rel="noopener"><img src="../assets/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a>
+        <span class="stores"><a class="store-badge" href="https://apps.apple.com/app/id6836771241" rel="noopener"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a><a class="play-badge" href="https://play.google.com/store/apps/details?id=org.riversresearch.bible.malayalam" rel="noopener"><img src="../assets/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a></span>
         <a class="btn btn-ghost" href="#apps">See the app</a>
       </div>
     </div>
@@ -377,12 +388,12 @@
               <img src="../assets/bible-ml.png" alt="വേദപുസ്തകം app icon: a lamp flame above an open book">
               <div>
                 <h3 lang="ml">വേദപുസ്തകം</h3>
-                <div class="chips"><span class="chip">Android</span><span class="chip soon">Coming soon on iPhone</span></div>
+                <div class="chips"><span class="chip">iPhone</span><span class="chip">Android</span></div>
               </div>
             </div>
             <p>Three Malayalam translations, four English ones, and the Hebrew and Greek texts. Each Malayalam word is linked to the Hebrew or Greek behind it, so you can tap a word and study it in Malayalam.</p>
             <div class="actions">
-              <a class="play-badge" href="https://play.google.com/store/apps/details?id=org.riversresearch.bible.malayalam" rel="noopener"><img src="../assets/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a>
+              <span class="stores"><a class="store-badge" href="https://apps.apple.com/app/id6836771241" rel="noopener"><img src="../assets/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a><a class="play-badge" href="https://play.google.com/store/apps/details?id=org.riversresearch.bible.malayalam" rel="noopener"><img src="../assets/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a></span>
               <a class="btn btn-ghost" href="#malayalam">See the screens</a>
             </div>
           </div>
