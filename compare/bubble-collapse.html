@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; script-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Air bubble collapsing next to a wall | Rivers Research</title>
+<meta name="description" content="The time the bubble takes to collapse is within 0.5 % of Rayleigh&#x27;s classical formula, and stays the same when the calculation is made more detailed. The highest pressure on the wall still changes with the level of detail, so it is not given as a final value.">
+<link rel="icon" href="../assets/rivers-favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://riversresearch.org/compare/bubble-collapse">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0B101D;--panel:#0E1221;--line:#242D45;--fg:#E6ECF6;--fg2:#AEB9CC;--muted:#7C889E;--accent:#F0A24B;--sans:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans)}a{color:var(--accent)}img{max-width:100%;display:block}
+.wrap{width:min(1240px,100% - 32px);margin-inline:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:10px;align-items:center;font-weight:600;color:var(--fg);text-decoration:none}
+header nav a{color:var(--fg2);text-decoration:none;font-size:14px;display:inline-block;padding:8px 0}
+h1{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.15;letter-spacing:-.015em;margin:36px 0 12px;text-wrap:balance}
+.lede{color:var(--fg2);max-width:70ch;margin:0}
+.res{margin:18px 0 0;max-width:70ch}
+.res b{display:block;font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:28px 24px;margin:36px 0 0}
+figure{margin:0}figure.wide{grid-column:1/-1}
+figure a{display:block;background:#fff;border-radius:6px;padding:8px}
+figure img{width:100%;height:auto;margin-inline:auto}
+figure.wide img{max-width:1100px}
+figcaption{color:var(--fg2);font-size:15px;margin-top:10px;max-width:70ch}
+.more{margin-top:34px;color:var(--muted);font-size:14px}
+footer{padding:26px 0 44px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:54px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{display:inline-block;padding:8px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="../"><img src="../assets/rivers-mark.svg" width="28" height="28" alt=""><span>Rivers Research</span></a><nav><a href="../#cases">All cases</a></nav></header>
+<main>
+<h1>Air bubble collapsing next to a wall</h1>
+<p class="lede">A shock wave in water collapses an air bubble beside a solid wall. Collapsing bubbles of this kind wear away ship propellers and pumps (cavitation damage).</p>
+<p class="res"><b>Result</b>The time the bubble takes to collapse is within 0.5 % of Rayleigh&#x27;s classical formula, and stays the same when the calculation is made more detailed. The highest pressure on the wall still changes with the level of detail, so it is not given as a final value.</p>
+<div class="figs">
+<figure><a href="../assets/sim/cmp/bubble-collapse-1.webp"><img src="../assets/sim/cmp/bubble-collapse-1.webp" width="446" height="387" alt="Chart 1 for Air bubble collapsing next to a wall" loading="lazy"></a><figcaption>Bubble size over time after a sudden rise in pressure, with no wall nearby. The simulation (green) collapses within 0.5 % of the classical time (vertical line).</figcaption></figure>
+<figure><a href="../assets/sim/cmp/bubble-collapse-2.webp"><img src="../assets/sim/cmp/bubble-collapse-2.webp" width="404" height="387" alt="Chart 2 for Air bubble collapsing next to a wall" loading="lazy"></a><figcaption>Bubble size over time when a shock wave hits it, alone and next to a wall. Next to the wall the bubble collapses earlier.</figcaption></figure>
+<figure><a href="../assets/sim/cmp/bubble-collapse-3.webp"><img src="../assets/sim/cmp/bubble-collapse-3.webp" width="424" height="387" alt="Chart 3 for Air bubble collapsing next to a wall" loading="lazy"></a><figcaption>Pressure on the wall during the collapse, on three grids. The peak keeps rising as the grid is made finer (126, 160 and 203 MPa), so it is not given as a final value.</figcaption></figure>
+</div>
+<p class="more">Compared with Rayleigh&#x27;s formula. Tap or click a chart to see it on its own. <a href="../assets/sim/bubble-collapse-validation.webp">Original combined figure</a></p>
+</main>
+<footer><span>© 2026 Rivers Research</span><a href="../#cases">Back to all cases</a></footer>
+</div>
+</body>
+</html>
